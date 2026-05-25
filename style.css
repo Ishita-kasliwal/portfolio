@@ -1,0 +1,83 @@
+img{
+    height:300px;
+    width:270px;
+    border:2px solid black;
+    border-radius: 20px;
+    margin:10px;
+    padding:5px;
+}
+
+@keyframes h1{
+    from{
+        font-size:0px;
+    }
+    to{
+        font-size:40px;
+    }
+}
+
+h1{
+    margin:10px;
+     animation: h1 4s linear 0s 1 normal;
+}
+
+
+
+h3{
+    margin:0px 10px 0px 10px ;
+     /* animation: h3 2s linear 0s 1 normal;  */
+
+   
+}
+
+p,#edutable{
+    margin: 0px 20px 0px 20px;
+}
+
+.per ,
+.year,
+.techskill {
+    text-align: center;
+}
+
+#edutable{
+    border:4px solid black;
+    border-radius: 20px;
+    width:500px;
+    background-color: rgb(227, 227, 182);
+    
+}
+
+#technical{
+    border:4px solid black;
+    border-radius: 20px;
+    width:500px;
+    margin:20px;
+    background-color: rgb(227,227,182);
+}
+
+.cont:hover{
+    color:red;
+}
+
+#all{
+    background-color: beige;
+}
+
+#coverbox{
+    border:3px solid black;
+    border-radius: 20px;;
+}
+
+.heading:hover{
+    font-size: 25px;
+}
+
+.resume{
+    font-size: 20px;
+}
+
+
+
+
+
